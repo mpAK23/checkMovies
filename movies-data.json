@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-16",
-  "count": 241,
+  "count": 243,
   "movies": [
     {
       "id": "practical_magic_2",
@@ -146,8 +146,8 @@
       "startDate": "2026-12-18",
       "releaseScale": "Blockbuster / Tentpole",
       "certifiedFresh": false,
-      "averageRating": 4.9,
-      "criticsScore": 49,
+      "averageRating": 4.5,
+      "criticsScore": 45,
       "audienceScore": null,
       "ratingSource": "Critics Average",
       "isEstimatedRating": false
@@ -176,7 +176,7 @@
       "certifiedFresh": false,
       "averageRating": 5.5,
       "criticsScore": 43,
-      "audienceScore": 69,
+      "audienceScore": 70,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
@@ -204,7 +204,7 @@
       "certifiedFresh": true,
       "averageRating": 8.7,
       "criticsScore": 91,
-      "audienceScore": 83,
+      "audienceScore": 81,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
@@ -328,8 +328,8 @@
       "startDate": "2026-12-04",
       "releaseScale": "Wide Release",
       "certifiedFresh": false,
-      "averageRating": 6,
-      "criticsScore": 42,
+      "averageRating": 5.9,
+      "criticsScore": 41,
       "audienceScore": 82,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
@@ -357,7 +357,7 @@
       "releaseScale": "Wide Release",
       "certifiedFresh": true,
       "averageRating": 8.9,
-      "criticsScore": 84,
+      "criticsScore": 85,
       "audienceScore": 94,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
@@ -440,9 +440,9 @@
       "startDate": "2026-12-11",
       "releaseScale": "Wide Release",
       "certifiedFresh": true,
-      "averageRating": 7.3,
+      "averageRating": 7.4,
       "criticsScore": 74,
-      "audienceScore": 72,
+      "audienceScore": 75,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
@@ -482,8 +482,8 @@
       "startDate": "2026-12-04",
       "releaseScale": "Wide Release",
       "certifiedFresh": false,
-      "averageRating": 5.3,
-      "criticsScore": 44,
+      "averageRating": 5.2,
+      "criticsScore": 43,
       "audienceScore": 63,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
@@ -512,7 +512,7 @@
       "certifiedFresh": false,
       "averageRating": 2.8,
       "criticsScore": 27,
-      "audienceScore": 30,
+      "audienceScore": 29,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
@@ -734,8 +734,8 @@
       "startDate": "2026-12-16",
       "releaseScale": "Mid-Wide / Genre",
       "certifiedFresh": false,
-      "averageRating": 9.5,
-      "criticsScore": 95,
+      "averageRating": 9.6,
+      "criticsScore": 96,
       "audienceScore": null,
       "ratingSource": "Critics Average",
       "isEstimatedRating": false
@@ -762,8 +762,8 @@
       "startDate": "2026-12-11",
       "releaseScale": "Mid-Wide / Genre",
       "certifiedFresh": false,
-      "averageRating": 4.6,
-      "criticsScore": 46,
+      "averageRating": 4.7,
+      "criticsScore": 47,
       "audienceScore": null,
       "ratingSource": "Critics Average",
       "isEstimatedRating": false
@@ -951,6 +951,20 @@
       "isEstimatedRating": false
     },
     {
+      "id": "atonement_2026",
+      "slug": "/m/atonement_2026",
+      "title": "Atonement",
+      "posterUrl": "https://resizing.flixster.com/5hYDYlUM_Dyl3qz90pmWs4LGyp8=/164x246/v2/https://resizing.flixster.com/uQTF-_qdYEVGaZfwvPcb_6e4fOY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzFmNDQ5MzBmLTk5OWMtNDFiMy1hNTIxLTcwMmI1NDQ2YzQyZC5qcGc=",
+      "startDate": "2026-10-02",
+      "releaseScale": "Limited / Indie",
+      "certifiedFresh": true,
+      "averageRating": 9.3,
+      "criticsScore": 93,
+      "audienceScore": null,
+      "ratingSource": "Critics Average",
+      "isEstimatedRating": false
+    },
+    {
       "id": "mars_attacks",
       "slug": "/m/mars_attacks",
       "title": "Mars Attacks!",
@@ -961,20 +975,6 @@
       "averageRating": 5.6,
       "criticsScore": 59,
       "audienceScore": 53,
-      "ratingSource": "Critics & Audience Avg",
-      "isEstimatedRating": false
-    },
-    {
-      "id": "filipinana_2026",
-      "slug": "/m/filipinana_2026",
-      "title": "Filipiñana",
-      "posterUrl": "https://resizing.flixster.com/1fIoGjHrj2q5tbs18XrYx0h-Orw=/164x246/v2/https://resizing.flixster.com/jCvMJQWdCVnuDoIE_sHrJjEpQBE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2IzMDZjMGVhLWI3M2QtNGM3Ny1hNDBkLTFlMjAyNmQ0ZDU2YS5qcGc=",
-      "startDate": "2026-08-28",
-      "releaseScale": "Limited / Indie",
-      "certifiedFresh": true,
-      "averageRating": 7.8,
-      "criticsScore": 89,
-      "audienceScore": 65,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
@@ -1042,9 +1042,9 @@
       "startDate": "2026-12-13",
       "releaseScale": "Limited / Indie",
       "certifiedFresh": false,
-      "averageRating": 8.9,
+      "averageRating": 9.1,
       "criticsScore": null,
-      "audienceScore": 89,
+      "audienceScore": 91,
       "ratingSource": "Audience Average",
       "isEstimatedRating": false
     },
@@ -1217,6 +1217,20 @@
       "isEstimatedRating": true
     },
     {
+      "id": "closure_2026",
+      "slug": "/m/closure_2026",
+      "title": "Closure",
+      "posterUrl": "https://resizing.flixster.com/juNoeqa5hfYjO5OuWbvdbswnV8Y=/164x246/v2/https://resizing.flixster.com/pq1-4Ft5lSAoAm2Ie4lydDaTdOI=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzZkYTM0NzAyLTYwMzEtNGRjNC05YjdlLWNmMzM1NmIyNDI5Yi5qcGc=",
+      "startDate": "2026-10-28",
+      "releaseScale": "Limited / Indie",
+      "certifiedFresh": false,
+      "averageRating": 9.6,
+      "criticsScore": 96,
+      "audienceScore": null,
+      "ratingSource": "Critics Average",
+      "isEstimatedRating": false
+    },
+    {
       "id": "rate_it_x",
       "slug": "/m/rate_it_x",
       "title": "Rate It X",
@@ -1294,8 +1308,8 @@
       "startDate": "2026-12-18",
       "releaseScale": "Limited / Indie",
       "certifiedFresh": false,
-      "averageRating": 5,
-      "criticsScore": 50,
+      "averageRating": 5.4,
+      "criticsScore": 54,
       "audienceScore": null,
       "ratingSource": "Critics Average",
       "isEstimatedRating": false
@@ -1427,17 +1441,31 @@
       "isEstimatedRating": true
     },
     {
-      "id": "the_hole_1998",
-      "slug": "/m/the_hole_1998",
-      "title": "The Hole",
-      "posterUrl": "https://resizing.flixster.com/wXJAeEkcnFADCCVyFQ_ZRs4CLsw=/164x246/v2/https://resizing.flixster.com/W08DJh31gx4-Jdwhu53D5QXMk_8=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2UyZTUzZWY3LWI2MmMtNDJmMi1hZDY5LWNlNjY5NTA2NmVkNi5qcGc=",
-      "startDate": "2026-07-10",
+      "id": "swallowtail_and_dragonfly",
+      "slug": "/m/swallowtail_and_dragonfly",
+      "title": "Swallowtail & Dragonfly",
+      "posterUrl": "https://resizing.flixster.com/zzC5cmjzGw85ZmoQsWaixuc_1P8=/164x246/v2/https://resizing.flixster.com/mWe94HEoaVTtrUXDYxHGja8_xTA=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2ZkOTc3ZTM2LTVjMDctNDUyNC1iZDg3LTYxN2EwMDdjY2Y2Zi5qcGc=",
+      "startDate": "2026-07-24",
       "releaseScale": "Limited / Indie",
       "certifiedFresh": false,
-      "averageRating": 8.5,
-      "criticsScore": 86,
-      "audienceScore": 84,
-      "ratingSource": "Critics & Audience Avg",
+      "averageRating": 7.5,
+      "criticsScore": null,
+      "audienceScore": null,
+      "ratingSource": "Early Buzz / Preview",
+      "isEstimatedRating": true
+    },
+    {
+      "id": "massacre_on_aisle_12",
+      "slug": "/m/massacre_on_aisle_12",
+      "title": "Massacre on Aisle 12",
+      "posterUrl": "https://resizing.flixster.com/cCNOKEQMnycuxaepCTpyUvoJeTU=/164x246/v2/https://resizing.flixster.com/AkMBPXqO6SibjXNjfNdCah6eb7A=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2RiYmM0OGYxLTJmZjctNDZlOC1hODk3LTExNmZiNGJiMmVlMS53ZWJw",
+      "startDate": "2017-01-27",
+      "releaseScale": "Limited / Indie",
+      "certifiedFresh": false,
+      "averageRating": 7.6,
+      "criticsScore": null,
+      "audienceScore": 76,
+      "ratingSource": "Audience Average",
       "isEstimatedRating": false
     },
     {
