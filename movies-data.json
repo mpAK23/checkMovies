@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-20",
   "count": 36,
   "movies": [
     {
@@ -181,20 +181,6 @@
       "isEstimatedRating": false
     },
     {
-      "id": "cameron_winter_at_carnegie_hall",
-      "slug": "/m/cameron_winter_at_carnegie_hall",
-      "title": "Cameron Winter at Carnegie Hall",
-      "posterUrl": "https://resizing.flixster.com/h-4aYIdbjtJCh05VgKqE_P511Ms=/164x246/v2/https://resizing.flixster.com/4nzplvnVdkkFolqfaWr852f8h_E=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2Q1MTdmY2YyLTM2ZjEtNDdiNi05NWI3LWNhYTIzMTdmODM2Yy5qcGc=",
-      "startDate": "2026-11-20",
-      "releaseScale": "Wide Release",
-      "certifiedFresh": false,
-      "averageRating": 10,
-      "criticsScore": 100,
-      "audienceScore": null,
-      "ratingSource": "Critics Average",
-      "isEstimatedRating": false
-    },
-    {
       "id": "tutu_2026",
       "slug": "/m/tutu_2026",
       "title": "Tutu",
@@ -209,11 +195,11 @@
       "isEstimatedRating": false
     },
     {
-      "id": "american_baby",
-      "slug": "/m/american_baby",
-      "title": "American Baby",
-      "posterUrl": "https://resizing.flixster.com/B4HIbQkM88sbB35dWZmF7pwn5Z8=/164x246/v2/https://resizing.flixster.com/L_Dg7JUDgHgVk85Ds-chvbYKsZM=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2I5YTVjODNlLThlYTMtNGI5OC1iODc1LWE2NjVlNmJlODczMy5qcGc=",
-      "startDate": "2026-12-11",
+      "id": "cameron_winter_at_carnegie_hall",
+      "slug": "/m/cameron_winter_at_carnegie_hall",
+      "title": "Cameron Winter at Carnegie Hall",
+      "posterUrl": "https://resizing.flixster.com/h-4aYIdbjtJCh05VgKqE_P511Ms=/164x246/v2/https://resizing.flixster.com/4nzplvnVdkkFolqfaWr852f8h_E=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2Q1MTdmY2YyLTM2ZjEtNDdiNi05NWI3LWNhYTIzMTdmODM2Yy5qcGc=",
+      "startDate": "2026-11-20",
       "releaseScale": "Wide Release",
       "certifiedFresh": false,
       "averageRating": 10,
@@ -228,6 +214,20 @@
       "title": "Hen",
       "posterUrl": "https://resizing.flixster.com/tg_x76N78lw4Avio9Y6Xj_03fWM=/164x246/v2/https://resizing.flixster.com/CuSgSBLJOjwMAoVqGxfomJ4odRQ=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzZiZGM3NzRhLTRjYmQtNGFmNy1hYTNkLThhNWNmYzE0OGI1Yy5wbmc=",
       "startDate": "2026-11-06",
+      "releaseScale": "Wide Release",
+      "certifiedFresh": false,
+      "averageRating": 10,
+      "criticsScore": 100,
+      "audienceScore": null,
+      "ratingSource": "Critics Average",
+      "isEstimatedRating": false
+    },
+    {
+      "id": "american_baby",
+      "slug": "/m/american_baby",
+      "title": "American Baby",
+      "posterUrl": "https://resizing.flixster.com/B4HIbQkM88sbB35dWZmF7pwn5Z8=/164x246/v2/https://resizing.flixster.com/L_Dg7JUDgHgVk85Ds-chvbYKsZM=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2I5YTVjODNlLThlYTMtNGI5OC1iODc1LWE2NjVlNmJlODczMy5qcGc=",
+      "startDate": "2026-12-11",
       "releaseScale": "Wide Release",
       "certifiedFresh": false,
       "averageRating": 10,
@@ -272,9 +272,9 @@
       "startDate": "2026-11-06",
       "releaseScale": "Wide Release",
       "certifiedFresh": true,
-      "averageRating": 9.4,
+      "averageRating": 9.5,
       "criticsScore": 99,
-      "audienceScore": 88,
+      "audienceScore": 89,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
@@ -307,20 +307,6 @@
       "isEstimatedRating": false
     },
     {
-      "id": "wildwood",
-      "slug": "/m/wildwood",
-      "title": "Wildwood",
-      "posterUrl": "https://resizing.flixster.com/gPNZYWtyMODaicuGSxJEszbGq1I=/164x246/v2/https://resizing.flixster.com/HpkfBndrOSDT-UQdWbwK7oq3Sc8=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzk5Nzk1ZGRkLTdkOGMtNDZmMy1hNzk4LTg4ZmYwODU2M2ViMi5qcGc=",
-      "startDate": "2026-10-23",
-      "releaseScale": "Wide Release",
-      "certifiedFresh": true,
-      "averageRating": 9.7,
-      "criticsScore": 97,
-      "audienceScore": 96,
-      "ratingSource": "Critics & Audience Avg",
-      "isEstimatedRating": false
-    },
-    {
       "id": "the_only_living_pickpocket_in_new_york",
       "slug": "/m/the_only_living_pickpocket_in_new_york",
       "title": "The Only Living Pickpocket in New York",
@@ -335,16 +321,16 @@
       "isEstimatedRating": false
     },
     {
-      "id": "its_a_wonderful_life",
-      "slug": "/m/its_a_wonderful_life",
-      "title": "It's a Wonderful Life",
-      "posterUrl": "https://resizing.flixster.com/ezIYmYbn-TBRhSXo-gkvPdxyhrg=/164x246/v2/https://resizing.flixster.com/Mn25ZPDA68cO--PPbYct0ndtWqo=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzE3MjMxOTA1LTBjNGEtNDcwOC1hZDI4LTdmNmQzZmRiYjRiOS5qcGc=",
-      "startDate": "2026-12-18",
+      "id": "wildwood",
+      "slug": "/m/wildwood",
+      "title": "Wildwood",
+      "posterUrl": "https://resizing.flixster.com/gPNZYWtyMODaicuGSxJEszbGq1I=/164x246/v2/https://resizing.flixster.com/HpkfBndrOSDT-UQdWbwK7oq3Sc8=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzk5Nzk1ZGRkLTdkOGMtNDZmMy1hNzk4LTg4ZmYwODU2M2ViMi5qcGc=",
+      "startDate": "2026-10-23",
       "releaseScale": "Wide Release",
       "certifiedFresh": true,
-      "averageRating": 9.6,
+      "averageRating": 9.7,
       "criticsScore": 97,
-      "audienceScore": 95,
+      "audienceScore": 96,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
@@ -475,6 +461,20 @@
       "isEstimatedRating": false
     },
     {
+      "id": "its_a_wonderful_life",
+      "slug": "/m/its_a_wonderful_life",
+      "title": "It's a Wonderful Life",
+      "posterUrl": "https://resizing.flixster.com/ezIYmYbn-TBRhSXo-gkvPdxyhrg=/164x246/v2/https://resizing.flixster.com/Mn25ZPDA68cO--PPbYct0ndtWqo=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzE3MjMxOTA1LTBjNGEtNDcwOC1hZDI4LTdmNmQzZmRiYjRiOS5qcGc=",
+      "startDate": "2026-12-18",
+      "releaseScale": "Wide Release",
+      "certifiedFresh": true,
+      "averageRating": 9.4,
+      "criticsScore": 94,
+      "audienceScore": 95,
+      "ratingSource": "Critics & Audience Avg",
+      "isEstimatedRating": false
+    },
+    {
       "id": "the_history_of_concrete",
       "slug": "/m/the_history_of_concrete",
       "title": "The History of Concrete",
@@ -526,8 +526,8 @@
       "certifiedFresh": true,
       "averageRating": 9.3,
       "criticsScore": 93,
-      "audienceScore": null,
-      "ratingSource": "Critics Average",
+      "audienceScore": 92,
+      "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     }
   ]
