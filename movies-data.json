@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30",
-  "count": 61,
+  "generatedAt": "2026-12-31",
+  "count": 68,
   "movies": [
     {
       "id": "practical_magic_2",
@@ -189,7 +189,7 @@
       "releaseScale": "Blockbuster / Tentpole",
       "certifiedFresh": false,
       "averageRating": 5.8,
-      "criticsScore": 42,
+      "criticsScore": 41,
       "audienceScore": 78,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
@@ -203,8 +203,8 @@
       "releaseScale": "Blockbuster / Tentpole",
       "certifiedFresh": false,
       "averageRating": 9.3,
-      "criticsScore": 91,
-      "audienceScore": 96,
+      "criticsScore": 89,
+      "audienceScore": 97,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
@@ -216,9 +216,23 @@
       "startDate": "2026-12-25",
       "releaseScale": "Blockbuster / Tentpole",
       "certifiedFresh": true,
-      "averageRating": 8.7,
-      "criticsScore": 91,
-      "audienceScore": 81,
+      "averageRating": 9,
+      "criticsScore": 92,
+      "audienceScore": 87,
+      "ratingSource": "Critics & Audience Avg",
+      "isEstimatedRating": false
+    },
+    {
+      "id": "king_2026",
+      "slug": "/m/king_2026",
+      "title": "King",
+      "posterUrl": "https://resizing.flixster.com/-fDJ5PUPM9Obs4jRKtEGQpq1F0s=/164x246/v2/https://resizing.flixster.com/BpJqAlo8PRtq-XJdfji4GQpjqvw=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzU1YzBmNDFmLTJjZGQtNDU0My1iMjU0LTYwM2UyYjg2ZGZhZS5qcGc=",
+      "startDate": "2026-12-24",
+      "releaseScale": "Blockbuster / Tentpole",
+      "certifiedFresh": false,
+      "averageRating": 4.3,
+      "criticsScore": 27,
+      "audienceScore": 62,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
@@ -232,21 +246,7 @@
       "certifiedFresh": false,
       "averageRating": 5.2,
       "criticsScore": 28,
-      "audienceScore": 81,
-      "ratingSource": "Critics & Audience Avg",
-      "isEstimatedRating": false
-    },
-    {
-      "id": "king_2026",
-      "slug": "/m/king_2026",
-      "title": "King",
-      "posterUrl": "https://resizing.flixster.com/-fDJ5PUPM9Obs4jRKtEGQpq1F0s=/164x246/v2/https://resizing.flixster.com/BpJqAlo8PRtq-XJdfji4GQpjqvw=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzU1YzBmNDFmLTJjZGQtNDU0My1iMjU0LTYwM2UyYjg2ZGZhZS5qcGc=",
-      "startDate": "2026-12-24",
-      "releaseScale": "Blockbuster / Tentpole",
-      "certifiedFresh": false,
-      "averageRating": 4.2,
-      "criticsScore": 27,
-      "audienceScore": 61,
+      "audienceScore": 82,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
@@ -258,10 +258,10 @@
       "startDate": "2026-12-25",
       "releaseScale": "Blockbuster / Tentpole",
       "certifiedFresh": true,
-      "averageRating": 9,
+      "averageRating": 8.6,
       "criticsScore": 90,
-      "audienceScore": null,
-      "ratingSource": "Critics Average",
+      "audienceScore": 82,
+      "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
     {
@@ -279,20 +279,6 @@
       "isEstimatedRating": false
     },
     {
-      "id": "i_play_rocky",
-      "slug": "/m/i_play_rocky",
-      "title": "I Play Rocky",
-      "posterUrl": "https://resizing.flixster.com/HzrHRhCzsZ4J-yF2o7T3RSTPTY4=/164x246/v2/https://resizing.flixster.com/UjpnDitPhEvvYtXNkzdkDuqku84=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzY1NTFmNDY2LThhYzAtNDE4OC04NjQyLTQyMjY4ZjNlMTg0ZC5qcGc=",
-      "startDate": "2026-11-20",
-      "releaseScale": "Wide Release",
-      "certifiedFresh": true,
-      "averageRating": 9.2,
-      "criticsScore": 87,
-      "audienceScore": 98,
-      "ratingSource": "Critics & Audience Avg",
-      "isEstimatedRating": false
-    },
-    {
       "id": "the_hunger_games_sunrise_on_the_reaping",
       "slug": "/m/the_hunger_games_sunrise_on_the_reaping",
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -303,6 +289,20 @@
       "averageRating": 7.8,
       "criticsScore": 66,
       "audienceScore": 93,
+      "ratingSource": "Critics & Audience Avg",
+      "isEstimatedRating": false
+    },
+    {
+      "id": "i_play_rocky",
+      "slug": "/m/i_play_rocky",
+      "title": "I Play Rocky",
+      "posterUrl": "https://resizing.flixster.com/HzrHRhCzsZ4J-yF2o7T3RSTPTY4=/164x246/v2/https://resizing.flixster.com/UjpnDitPhEvvYtXNkzdkDuqku84=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzY1NTFmNDY2LThhYzAtNDE4OC04NjQyLTQyMjY4ZjNlMTg0ZC5qcGc=",
+      "startDate": "2026-11-20",
+      "releaseScale": "Wide Release",
+      "certifiedFresh": true,
+      "averageRating": 9.2,
+      "criticsScore": 87,
+      "audienceScore": 98,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
@@ -345,6 +345,20 @@
       "averageRating": 5.8,
       "criticsScore": 36,
       "audienceScore": 85,
+      "ratingSource": "Critics & Audience Avg",
+      "isEstimatedRating": false
+    },
+    {
+      "id": "project_hail_mary",
+      "slug": "/m/project_hail_mary",
+      "title": "Project Hail Mary",
+      "posterUrl": "https://resizing.flixster.com/86IFvaxeOt_5poDYm452UFh4w38=/164x246/v2/https://resizing.flixster.com/YQZycsC9dUJMNkchTU5ktE3tHQM=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2I3ZTViY2RiLWUxYmQtNDY2ZS1hN2NhLTViOTQ4NGEyNDdmZS5qcGc=",
+      "startDate": "2026-12-11",
+      "releaseScale": "Wide Release",
+      "certifiedFresh": true,
+      "averageRating": 9.5,
+      "criticsScore": 95,
+      "audienceScore": 95,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
@@ -398,11 +412,11 @@
       "startDate": "2027-01-01",
       "releaseScale": "Wide Release",
       "certifiedFresh": false,
-      "averageRating": 7.6,
-      "criticsScore": null,
+      "averageRating": 0.7,
+      "criticsScore": 7,
       "audienceScore": null,
-      "ratingSource": "Early Buzz / Preview",
-      "isEstimatedRating": true
+      "ratingSource": "Critics Average",
+      "isEstimatedRating": false
     },
     {
       "id": "coward_2026",
@@ -442,7 +456,7 @@
       "certifiedFresh": true,
       "averageRating": 8.2,
       "criticsScore": 79,
-      "audienceScore": 85,
+      "audienceScore": 86,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
@@ -496,8 +510,8 @@
       "startDate": "2026-11-06",
       "releaseScale": "Wide Release",
       "certifiedFresh": false,
-      "averageRating": 6.6,
-      "criticsScore": 49,
+      "averageRating": 6.7,
+      "criticsScore": 50,
       "audienceScore": 87,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
@@ -540,36 +554,8 @@
       "certifiedFresh": true,
       "averageRating": 9.2,
       "criticsScore": 94,
-      "audienceScore": 90,
+      "audienceScore": 89,
       "ratingSource": "Critics & Audience Avg",
-      "isEstimatedRating": false
-    },
-    {
-      "id": "look_back_2026",
-      "slug": "/m/look_back_2026",
-      "title": "Look Back",
-      "posterUrl": "https://resizing.flixster.com/ZiLBrhEtdU6cynaE6R64-9on0jU=/164x246/v2/https://resizing.flixster.com/ITJJ8hcdCoRgWHc3B8x9hRP2FSQ=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzhiZWY4ZDIwLTg5ZWEtNDJkYi04YmQzLTRhMGE1ZDZlZTZkMy5wbmc=",
-      "startDate": "2026-12-30",
-      "releaseScale": "Wide Release",
-      "certifiedFresh": true,
-      "averageRating": 8.6,
-      "criticsScore": 86,
-      "audienceScore": null,
-      "ratingSource": "Critics Average",
-      "isEstimatedRating": false
-    },
-    {
-      "id": "tender_loving_care_2026",
-      "slug": "/m/tender_loving_care_2026",
-      "title": "Tender Loving Care",
-      "posterUrl": "https://resizing.flixster.com/n4kqD0TmuNI6hLAZHj1P3VA7-PQ=/164x246/v2/https://resizing.flixster.com/D1MZaI8c-Pd9LPUeafiQ5TAkkKE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzMxYjliOGM5LTM2Y2QtNDk0Ny05YTI0LTdmMmFmMzNmNzBkOC5qcGc=",
-      "startDate": "2026-12-11",
-      "releaseScale": "Mid-Wide / Genre",
-      "certifiedFresh": true,
-      "averageRating": 10,
-      "criticsScore": 100,
-      "audienceScore": null,
-      "ratingSource": "Critics Average",
       "isEstimatedRating": false
     },
     {
@@ -587,6 +573,34 @@
       "isEstimatedRating": false
     },
     {
+      "id": "tender_loving_care_2026",
+      "slug": "/m/tender_loving_care_2026",
+      "title": "Tender Loving Care",
+      "posterUrl": "https://resizing.flixster.com/n4kqD0TmuNI6hLAZHj1P3VA7-PQ=/164x246/v2/https://resizing.flixster.com/D1MZaI8c-Pd9LPUeafiQ5TAkkKE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzMxYjliOGM5LTM2Y2QtNDk0Ny05YTI0LTdmMmFmMzNmNzBkOC5qcGc=",
+      "startDate": "2026-12-11",
+      "releaseScale": "Mid-Wide / Genre",
+      "certifiedFresh": true,
+      "averageRating": 10,
+      "criticsScore": 100,
+      "audienceScore": null,
+      "ratingSource": "Critics Average",
+      "isEstimatedRating": false
+    },
+    {
+      "id": "look_back_2026",
+      "slug": "/m/look_back_2026",
+      "title": "Look Back",
+      "posterUrl": "https://resizing.flixster.com/ZiLBrhEtdU6cynaE6R64-9on0jU=/164x246/v2/https://resizing.flixster.com/ITJJ8hcdCoRgWHc3B8x9hRP2FSQ=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzhiZWY4ZDIwLTg5ZWEtNDJkYi04YmQzLTRhMGE1ZDZlZTZkMy5wbmc=",
+      "startDate": "2026-12-30",
+      "releaseScale": "Mid-Wide / Genre",
+      "certifiedFresh": true,
+      "averageRating": 8.7,
+      "criticsScore": 87,
+      "audienceScore": null,
+      "ratingSource": "Critics Average",
+      "isEstimatedRating": false
+    },
+    {
       "id": "frankenstein_2025",
       "slug": "/m/frankenstein_2025",
       "title": "Frankenstein",
@@ -598,20 +612,6 @@
       "criticsScore": 85,
       "audienceScore": 94,
       "ratingSource": "Critics & Audience Avg",
-      "isEstimatedRating": false
-    },
-    {
-      "id": "cameron_winter_at_carnegie_hall",
-      "slug": "/m/cameron_winter_at_carnegie_hall",
-      "title": "Cameron Winter at Carnegie Hall",
-      "posterUrl": "https://resizing.flixster.com/h-4aYIdbjtJCh05VgKqE_P511Ms=/164x246/v2/https://resizing.flixster.com/4nzplvnVdkkFolqfaWr852f8h_E=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2Q1MTdmY2YyLTM2ZjEtNDdiNi05NWI3LWNhYTIzMTdmODM2Yy5qcGc=",
-      "startDate": "2026-11-20",
-      "releaseScale": "Mid-Wide / Genre",
-      "certifiedFresh": false,
-      "averageRating": 10,
-      "criticsScore": 100,
-      "audienceScore": null,
-      "ratingSource": "Critics Average",
       "isEstimatedRating": false
     },
     {
@@ -629,6 +629,20 @@
       "isEstimatedRating": false
     },
     {
+      "id": "cameron_winter_at_carnegie_hall",
+      "slug": "/m/cameron_winter_at_carnegie_hall",
+      "title": "Cameron Winter at Carnegie Hall",
+      "posterUrl": "https://resizing.flixster.com/h-4aYIdbjtJCh05VgKqE_P511Ms=/164x246/v2/https://resizing.flixster.com/4nzplvnVdkkFolqfaWr852f8h_E=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2Q1MTdmY2YyLTM2ZjEtNDdiNi05NWI3LWNhYTIzMTdmODM2Yy5qcGc=",
+      "startDate": "2026-11-20",
+      "releaseScale": "Mid-Wide / Genre",
+      "certifiedFresh": false,
+      "averageRating": 10,
+      "criticsScore": 100,
+      "audienceScore": null,
+      "ratingSource": "Critics Average",
+      "isEstimatedRating": false
+    },
+    {
       "id": "the_gallerist",
       "slug": "/m/the_gallerist",
       "title": "The Gallerist",
@@ -638,7 +652,7 @@
       "certifiedFresh": false,
       "averageRating": 5.2,
       "criticsScore": 44,
-      "audienceScore": 61,
+      "audienceScore": 62,
       "ratingSource": "Critics & Audience Avg",
       "isEstimatedRating": false
     },
@@ -671,6 +685,20 @@
       "isEstimatedRating": false
     },
     {
+      "id": "closure_2026",
+      "slug": "/m/closure_2026",
+      "title": "Closure",
+      "posterUrl": "https://resizing.flixster.com/juNoeqa5hfYjO5OuWbvdbswnV8Y=/164x246/v2/https://resizing.flixster.com/pq1-4Ft5lSAoAm2Ie4lydDaTdOI=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzZkYTM0NzAyLTYwMzEtNGRjNC05YjdlLWNmMzM1NmIyNDI5Yi5qcGc=",
+      "startDate": "2026-10-28",
+      "releaseScale": "Mid-Wide / Genre",
+      "certifiedFresh": false,
+      "averageRating": 9.6,
+      "criticsScore": 96,
+      "audienceScore": null,
+      "ratingSource": "Critics Average",
+      "isEstimatedRating": false
+    },
+    {
       "id": "athimanoharam",
       "slug": "/m/athimanoharam",
       "title": "Athimanoharam",
@@ -685,20 +713,6 @@
       "isEstimatedRating": true
     },
     {
-      "id": "dada_2026",
-      "slug": "/m/dada_2026",
-      "title": "Dada",
-      "posterUrl": "https://resizing.flixster.com/pQP-mBo4b9I8s2afoEO6-B1R6EM=/164x246/v2/https://resizing.flixster.com/iMfZrpFwYR0TQ1vM-27yZ_e83Es=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzQzNTk0NmYyLWNhNzUtNDdmOC05NmY1LWFkYzAwN2NjNmE2MC5qcGc=",
-      "startDate": "2026-12-23",
-      "releaseScale": "Mid-Wide / Genre",
-      "certifiedFresh": false,
-      "averageRating": 5.1,
-      "criticsScore": null,
-      "audienceScore": 51,
-      "ratingSource": "Audience Average",
-      "isEstimatedRating": false
-    },
-    {
       "id": "nuisance_bear",
       "slug": "/m/nuisance_bear",
       "title": "Nuisance Bear",
@@ -710,6 +724,20 @@
       "criticsScore": 98,
       "audienceScore": null,
       "ratingSource": "Critics Average",
+      "isEstimatedRating": false
+    },
+    {
+      "id": "dada_2026",
+      "slug": "/m/dada_2026",
+      "title": "Dada",
+      "posterUrl": "https://resizing.flixster.com/pQP-mBo4b9I8s2afoEO6-B1R6EM=/164x246/v2/https://resizing.flixster.com/iMfZrpFwYR0TQ1vM-27yZ_e83Es=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzQzNTk0NmYyLWNhNzUtNDdmOC05NmY1LWFkYzAwN2NjNmE2MC5qcGc=",
+      "startDate": "2026-12-23",
+      "releaseScale": "Mid-Wide / Genre",
+      "certifiedFresh": false,
+      "averageRating": 5.1,
+      "criticsScore": null,
+      "audienceScore": 51,
+      "ratingSource": "Audience Average",
       "isEstimatedRating": false
     },
     {
@@ -755,6 +783,20 @@
       "isEstimatedRating": true
     },
     {
+      "id": "filipinana_2026",
+      "slug": "/m/filipinana_2026",
+      "title": "Filipiñana",
+      "posterUrl": "https://resizing.flixster.com/1fIoGjHrj2q5tbs18XrYx0h-Orw=/164x246/v2/https://resizing.flixster.com/jCvMJQWdCVnuDoIE_sHrJjEpQBE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2IzMDZjMGVhLWI3M2QtNGM3Ny1hNDBkLTFlMjAyNmQ0ZDU2YS5qcGc=",
+      "startDate": "2026-08-28",
+      "releaseScale": "Mid-Wide / Genre",
+      "certifiedFresh": true,
+      "averageRating": 7.7,
+      "criticsScore": 89,
+      "audienceScore": 63,
+      "ratingSource": "Critics & Audience Avg",
+      "isEstimatedRating": false
+    },
+    {
       "id": "begotten",
       "slug": "/m/begotten",
       "title": "Begotten",
@@ -783,6 +825,20 @@
       "isEstimatedRating": true
     },
     {
+      "id": "un_flic",
+      "slug": "/m/un_flic",
+      "title": "Un Flic",
+      "posterUrl": "https://resizing.flixster.com/fKQxGa0Me8m5CYu0Svk1Uoca20U=/164x246/v2/https://resizing.flixster.com/0gVEsI6s7GD9HKoHxaTryJ3PfI0=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzZkYTczMTAzLTQ2NjUtNGE5ZC1hYjllLWMwYmY0NDIxNWQ2OC5qcGc=",
+      "startDate": "2027-01-01",
+      "releaseScale": "Mid-Wide / Genre",
+      "certifiedFresh": false,
+      "averageRating": 7.8,
+      "criticsScore": 85,
+      "audienceScore": 69,
+      "ratingSource": "Critics & Audience Avg",
+      "isEstimatedRating": false
+    },
+    {
       "id": "hen",
       "slug": "/m/hen",
       "title": "Hen",
@@ -797,17 +853,17 @@
       "isEstimatedRating": false
     },
     {
-      "id": "un_flic",
-      "slug": "/m/un_flic",
-      "title": "Un Flic",
-      "posterUrl": "https://resizing.flixster.com/fKQxGa0Me8m5CYu0Svk1Uoca20U=/164x246/v2/https://resizing.flixster.com/0gVEsI6s7GD9HKoHxaTryJ3PfI0=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzZkYTczMTAzLTQ2NjUtNGE5ZC1hYjllLWMwYmY0NDIxNWQ2OC5qcGc=",
-      "startDate": "2027-01-01",
+      "id": "puella_magi_madoka_magica_the_movie_rebellion",
+      "slug": "/m/puella_magi_madoka_magica_the_movie_rebellion",
+      "title": "Puella Magi Madoka Magica the Movie: Rebellion",
+      "posterUrl": "https://resizing.flixster.com/wot1b-eLMD05Ig-gUZnvsCGoCzc=/164x246/v2/https://resizing.flixster.com/n6Y7mjp-tl8OlOPbf5qzUihOieY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2U5ZWUxZTExLWIwMDEtNDc0Mi05Nzk2LTkxYTlkZDYxNTMwZS5wbmc=",
+      "startDate": "2027-01-02",
       "releaseScale": "Mid-Wide / Genre",
       "certifiedFresh": false,
-      "averageRating": 7.8,
-      "criticsScore": 85,
-      "audienceScore": 69,
-      "ratingSource": "Critics & Audience Avg",
+      "averageRating": 8.9,
+      "criticsScore": null,
+      "audienceScore": 89,
+      "ratingSource": "Audience Average",
       "isEstimatedRating": false
     },
     {
@@ -853,17 +909,17 @@
       "isEstimatedRating": true
     },
     {
-      "id": "puella_magi_madoka_magica_the_movie_rebellion",
-      "slug": "/m/puella_magi_madoka_magica_the_movie_rebellion",
-      "title": "Puella Magi Madoka Magica the Movie: Rebellion",
-      "posterUrl": "https://resizing.flixster.com/wot1b-eLMD05Ig-gUZnvsCGoCzc=/164x246/v2/https://resizing.flixster.com/n6Y7mjp-tl8OlOPbf5qzUihOieY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2U5ZWUxZTExLWIwMDEtNDc0Mi05Nzk2LTkxYTlkZDYxNTMwZS5wbmc=",
-      "startDate": "2027-01-02",
-      "releaseScale": "Mid-Wide / Genre",
+      "id": "mary_oliver_saved_by_the_beauty_of_the_world",
+      "slug": "/m/mary_oliver_saved_by_the_beauty_of_the_world",
+      "title": "Mary Oliver: Saved by the Beauty of the World",
+      "posterUrl": "https://resizing.flixster.com/KNIBZ9J5TV9GWYgBxxLYmG5NDck=/164x246/v2/https://resizing.flixster.com/9L6VJIX0ozIHd3ef11ANpNKAX8E=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzMyMjRlZGI3LWQwZWEtNDEzYy1hZjUzLWMzNjE5OTQxZjI1Zi5qcGc=",
+      "startDate": "2026-07-03",
+      "releaseScale": "Limited / Indie",
       "certifiedFresh": false,
-      "averageRating": 8.9,
-      "criticsScore": null,
-      "audienceScore": 89,
-      "ratingSource": "Audience Average",
+      "averageRating": 9.4,
+      "criticsScore": 94,
+      "audienceScore": null,
+      "ratingSource": "Critics Average",
       "isEstimatedRating": false
     },
     {
@@ -872,9 +928,51 @@
       "title": "Baa: Ek Yoddha",
       "posterUrl": "https://resizing.flixster.com/TWGAcxBtKvrEAtWtQJxqd9A1s4I=/164x246/v2/https://resizing.flixster.com/OdjD381xAi6wHOjzKt3ZmcSyEpg=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzNkZjRiNmU2LTU0ZWMtNDA0NS05NmM3LTk0ZmI4NDEzZTMxMS5wbmc=",
       "startDate": "2027-01-01",
-      "releaseScale": "Mid-Wide / Genre",
+      "releaseScale": "Limited / Indie",
       "certifiedFresh": false,
       "averageRating": 8.3,
+      "criticsScore": null,
+      "audienceScore": null,
+      "ratingSource": "Early Buzz / Preview",
+      "isEstimatedRating": true
+    },
+    {
+      "id": "mysaa",
+      "slug": "/m/mysaa",
+      "title": "Mysaa",
+      "posterUrl": "https://resizing.flixster.com/2plzFs0WVCJVRZiz4WSYAwKdyrA=/164x246/v2/https://resizing.flixster.com/AFQ4Cbux73XgEo9X4w43bVQCv7M=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzJiOGE5ZTJhLWQ0ODItNDY0YS1iOGE4LThhMjI3Y2JlZWNiZC5qcGc=",
+      "startDate": "2027-01-01",
+      "releaseScale": "Limited / Indie",
+      "certifiedFresh": false,
+      "averageRating": 7.5,
+      "criticsScore": null,
+      "audienceScore": null,
+      "ratingSource": "Early Buzz / Preview",
+      "isEstimatedRating": true
+    },
+    {
+      "id": "visa_vintara_saradaga",
+      "slug": "/m/visa_vintara_saradaga",
+      "title": "VISA: Vintara Saradaga",
+      "posterUrl": "https://resizing.flixster.com/GDwXSiKAw4j0RiwAVtTUjSWP_o0=/164x246/v2/https://resizing.flixster.com/FOGSsDo0Wdm7r6fpyxKGbBvFXeg=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzFkYTdhNjFkLTVkN2MtNDI1MC04YjUwLWFjMjRiMjc2MmQzMC5qcGc=",
+      "startDate": "2027-01-01",
+      "releaseScale": "Limited / Indie",
+      "certifiedFresh": false,
+      "averageRating": 8.6,
+      "criticsScore": null,
+      "audienceScore": null,
+      "ratingSource": "Early Buzz / Preview",
+      "isEstimatedRating": true
+    },
+    {
+      "id": "asareeri",
+      "slug": "/m/asareeri",
+      "title": "Asareeri",
+      "posterUrl": "https://resizing.flixster.com/KoMP4ichlikOEQ4es6Ei54MizYw=/164x246/v2/https://resizing.flixster.com/E6R7fV3m1zKvPOuo9Ne7zuNzeeI=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2NlZjYyYmY2LWIyNzctNGVjNC05OWQ1LTkxOWEyMWQ0MWVlYS5qcGc=",
+      "startDate": "2027-01-01",
+      "releaseScale": "Limited / Indie",
+      "certifiedFresh": false,
+      "averageRating": 8,
       "criticsScore": null,
       "audienceScore": null,
       "ratingSource": "Early Buzz / Preview",
